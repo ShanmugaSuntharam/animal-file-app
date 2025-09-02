@@ -1,0 +1,10 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="150" cy="150" r="120" fill="#D2691E" stroke="#8B4513" stroke-width="3"/>
+            <circle cx="120" cy="120" r="15" fill="#000"/>
+            <circle cx="180" cy="120" r="15" fill="#000"/>
+            <ellipse cx="150" cy="140" rx="20" ry="15" fill="#000"/>
+            <path d="M120 180 Q150 200 180 180" stroke="#000" stroke-width="4" fill="none"/>
+            <ellipse cx="90" cy="100" rx="25" ry="40" fill="#D2691E"/>
+            <ellipse cx="210" cy="100" rx="25" ry="40" fill="#D2691E"/>
+            <text x="150" y="250" font-family="Arial" font-size="32" fill="#000" text-anchor="middle">🐶 Dog</text>
+        </svg>
